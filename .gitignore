@@ -1,0 +1,9 @@
+.gradle/
+build/
+app/build/
+.idea/
+local.properties
+*.iml
+.DS_Store
+class_manager.db
+class_manager.db-journal
